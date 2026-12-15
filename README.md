@@ -61,7 +61,7 @@ I'm focused on backend engineering and keep improving my skills through hands-on
 
 ## 🏅 Certifications & Achievements
   
-![Google IT SUPPORT Certificate](./assets/google-technical-support-fundamentals-certificate.png)
+![Google IT SUPPORT Certificate](./assets/Coursera-U8QUR6EAKK3A-(1).png)
 
 **[Verify this certificate on Coursera](https://coursera.org/verify/DPK80OXHOL1J)**
 
